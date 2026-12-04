@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VEEZEE — студія ігор і застосунків</title>
-  <meta name="description" content="VEEZEE — незалежна студія, що робить мобільні ігри й застосунки. Перша гра — Knife Quest: Spin &amp; Hit.">
+  <meta name="description" content="VEEZEE — незалежна студія мобільних ігор і простих застосунків без реклами для Android: Knife Quest, Pixel Wings, Lastly, Loudo та інші.">
   <meta name="theme-color" content="#1a0d42">
-  <link rel="icon" href="assets/veezee_small_light.webp">
+  <link rel="icon" href="assets/veezee_mark.webp">
   <link rel="alternate" hreflang="en" href="index.html">
   <link rel="alternate" hreflang="uk" href="uk.html">
   <meta property="og:title" content="VEEZEE — студія ігор і застосунків">
   <meta property="og:description" content="Незалежна студія мобільних ігор і застосунків.">
   <meta property="og:image" content="assets/knife-quest-banner.jpg">
+  <script>try{var t=localStorage.getItem('vz-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
 </head>
@@ -21,9 +22,10 @@
   <header class="site-header">
     <nav class="nav wrap" aria-label="Головне меню">
       <a class="brand" href="#top" aria-label="VEEZEE — на головну">
-        <img src="assets/veezee_small_light.webp" alt="VEEZEE" width="407" height="180">
+        <img src="assets/veezee_mark.webp" alt="" width="153" height="180"><span class="brand-text">VEEZEE<small>Ігри та застосунки</small></span>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
+      <div class="nav-tools"><button class="theme-toggle" type="button" aria-label="Світла / темна тема"><span aria-hidden="true"></span></button>
+      <button class="menu-toggle" type="button" aria-label="Меню" aria-expanded="false"><span></span></button></div>
       <ul class="menu">
         <li><a href="#games">Ігри</a></li>
         <li><a href="#apps">Застосунки</a></li>
@@ -47,7 +49,7 @@
             <a class="btn btn-ghost" href="#contact">Написати нам</a>
           </div>
         </div>
-        <div class="hero-art"><img class="hero-logo" src="assets/veezee_logo.webp" alt="Лого VEEZEE Game Studio" width="640" height="722"></div>
+        <div class="hero-art"><img class="hero-logo" src="assets/veezee_logo_v2.webp" alt="VEEZEE — ігри та застосунки" width="640" height="722"></div>
       </div>
     </section>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -84,6 +86,60 @@
             </div>
           </div>
         </article>
+
+        <h3 class="pgroup">Усі ігри</h3>
+<!-- CATALOG:games -->
+<div class="pgrid">
+<article class="pcard reveal" id="p-knife-quest">
+  <div class="pcard-top"><img src="assets/products/knife-quest.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Knife Quest: Spin &amp; Hit</h3><p class="pgenre">Аркада</p></div></div>
+  <span class="pill pill-test">Закритий тест</span>
+  <p class="pdesc">Кидайте ножі в мішень, що обертається, оминайте встромлені леза й перемагайте босів.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/knife-quest.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-pixel-wings">
+  <div class="pcard-top"><img src="assets/products/pixel-wings.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Pixel Wings</h3><p class="pgenre">Нескінченна літалка</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Тап — помах крилами: проведіть курча між перешкодами, збирайте монети, пір&#x27;я і 18 істот.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/pixel-wings.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-block-quest">
+  <div class="pcard-top"><img src="assets/products/block-quest.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Block Quest</h3><p class="pgenre">Блок-пазл</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Класичний блок-пазл 8×8: ставте фігури, очищуйте ряди й стовпці, робіть комбо й використовуйте бустери.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/block-quest.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-arrow-escape">
+  <div class="pcard-top"><img src="assets/products/arrow-escape.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Стрілки: Втеча</h3><p class="pgenre">Головоломка</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Звільніть поле: торкайтеся стрілок у правильному порядку, щоб кожна вилетіла, нікого не зачепивши.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/arrow-escape.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-cyber-knife">
+  <div class="pcard-top"><img src="assets/products/cyber-knife.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Cyber Knife</h3><p class="pgenre">Аркада</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Неоновий кіберпанк: влучайте ножами в ядро, що обертається, робіть ідеальні серії кидків.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/cyber-knife.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-birdy-trip">
+  <div class="pcard-top"><img src="assets/products/birdy-trip.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Flock Away</h3><p class="pgenre">Літалка одним дотиком</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Тримайте — вгору, відпустіть — вниз: летіть від соняшникових полів до нічного міста й збирайте зграю.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/birdy-trip.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-horde-defense">
+  <div class="pcard-top"><img src="assets/products/horde-defense.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Orc Gate</h3><p class="pgenre">Tower defense</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Втримайте браму від орди орків: ставте лучників, стрільців і ґолемів і виживайте хвиля за хвилею.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/horde-defense.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-beaver-blasters">
+  <div class="pcard-top"><img src="assets/products/beaver-blasters.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Beaver Blasters</h3><p class="pgenre">Idle-стрілялка</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Бобри боронять греблю від колод, крижин і плотів: прокачуйте команду, бийте босів, розбудовуйте греблю.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/beaver-blasters.html">Приватність</a></div>
+</article>
+</div>
+<!-- /CATALOG:games -->
       </div>
     </section>
 
@@ -92,25 +148,72 @@
         <div class="section-head reveal">
           <span class="kicker">Застосунки</span>
           <h2>Застосунки</h2>
-          <p>Окрім ігор, ми робимо невеликі застосунки, які добре виконують одну справу. Перші вже на підході.</p>
+          <p>Невеликі застосунки, що добре роблять одну справу: без реклами, без акаунтів, дані лишаються на телефоні.</p>
         </div>
-        <div class="grid grid-3">
-          <div class="card soon reveal">
-            <span class="badge">Незабаром</span>
-            <h3>Щоденні інструменти</h3>
-            <p>Прості й швидкі застосунки для дрібних справ дня.</p>
-          </div>
-          <div class="card soon reveal">
-            <span class="badge">Незабаром</span>
-            <h3>Нічого зайвого</h3>
-            <p>Чистий дизайн, без зайвих реєстрацій, з повагою до вашої приватності.</p>
-          </div>
-          <div class="card soon reveal">
-            <span class="badge">Незабаром</span>
-            <h3>Хочете дізнатися першими?</h3>
-            <p>Напишіть нам — і ми повідомимо, щойно вийде перший застосунок.</p>
-          </div>
-        </div>
+        <!-- CATALOG:apps -->
+<div class="pgrid">
+<article class="pcard reveal" id="p-lastly">
+  <div class="pcard-top"><img src="assets/products/lastly.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Lastly</h3><p class="pgenre">Трекер «коли востаннє»</p></div></div>
+  <span class="pill pill-test">Закритий тест</span>
+  <p class="pdesc">Пам&#x27;ятайте, коли востаннє щось робили: полили квіти, змінили фільтр, подзвонили мамі. Нагадування, віджети, без реклами.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="lastly-privacy.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-tapecalc">
+  <div class="pcard-top"><img src="assets/products/tapecalc.webp" alt="" width="64" height="64" loading="lazy"><div><h3>TapeCalc</h3><p class="pgenre">Калькулятор футів і дюймів</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Калькулятор для теслярів: вводьте розміри так, як читаєте з рулетки, — фути, дюйми, дроби, точно.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/tapecalc.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-day-count">
+  <div class="pcard-top"><img src="assets/products/day-count.webp" alt="" width="64" height="64" loading="lazy"><div><h3>DayCount</h3><p class="pgenre">Відлік днів</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Відлік до важливих дат і днів від особливих: дні народження, поїздки, річниці, з віджетами.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/day-count.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-fresh-shelf">
+  <div class="pcard-top"><img src="assets/products/fresh-shelf.webp" alt="" width="64" height="64" loading="lazy"><div><h3>FreshShelf</h3><p class="pgenre">Трекер строків придатності</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Відстежуйте строки придатності за секунди, отримуйте нагадування до того, як щось зіпсується.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/fresh-shelf.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-true-level">
+  <div class="pcard-top"><img src="assets/products/true-level.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Levelo</h3><p class="pgenre">Рівень і кутомір</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Бульбашковий рівень, рівень поверхні й кутомір в одному акуратному інструменті, з утриманням і калібруванням.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/true-level.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-noise-meter">
+  <div class="pcard-top"><img src="assets/products/noise-meter.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Loudo</h3><p class="pgenre">Вимірювач шуму</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Вимірюйте рівень звуку в дБ з A-зважуванням, бачте зони шуму й ведіть журнал вимірів.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/noise-meter.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-tally-count">
+  <div class="pcard-top"><img src="assets/products/tally-count.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Pebbly</h3><p class="pgenre">Лічильник</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Рахуйте будь-що великим полем для тапу: кілька лічильників, цілі, історія й суми за день.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/tally-count.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-score-keeper">
+  <div class="pcard-top"><img src="assets/products/score-keeper.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Scoreling</h3><p class="pgenre">Рахунок для ігор</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Рахунок у настільних і карткових іграх: гравці з кольорами, раунди, шаблони ігор і таймер.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/score-keeper.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-wheel-pick">
+  <div class="pcard-top"><img src="assets/products/wheel-pick.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Choosly</h3><p class="pgenre">Колесо вибору</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Крутіть колесо, обирайте, хто перший, діліть на команди, підкидайте монетку чи кубики — завжди чесно.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/wheel-pick.html">Приватність</a></div>
+</article>
+<article class="pcard reveal" id="p-shift-pay">
+  <div class="pcard-top"><img src="assets/products/shift-pay.webp" alt="" width="64" height="64" loading="lazy"><div><h3>Shiftfolio</h3><p class="pgenre">Графік змін і оплата</p></div></div>
+  <span class="pill pill-soon">Незабаром</span>
+  <p class="pdesc">Плануйте денні й нічні зміни з готовими графіками (2/2, 3/1, 5/2) і бачте години й оплату за місяць.</p>
+  <div class="plinks"><span class="pbtn pbtn-muted" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-8.9c.5-.3.5-1 0-1.3L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>Незабаром у Google Play</span><a class="plink" href="privacy/shift-pay.html">Приватність</a></div>
+</article>
+</div>
+<!-- /CATALOG:apps -->
       </div>
     </section>
 
@@ -163,12 +266,12 @@
         <li><a href="#apps">Застосунки</a></li>
         <li><a href="#about">Про нас</a></li>
         <li><a href="#contact">Контакти</a></li>
-        <li><a href="privacy-uk.html">Політика конфіденційності</a></li>
+        <li><a href="privacy/index.html">Політика конфіденційності</a></li>
         <li><a href="index.html" hreflang="en" lang="en">English</a></li>
       </ul>
       <div class="footer-bottom">
         <p class="studio"><strong>VEEZEE</strong><br>Незалежна студія ігор і застосунків<br><a href="mailto:veezeegamesstudio@gmail.com">veezeegamesstudio@gmail.com</a><br>© <span id="year">2026</span> VEEZEE. Усі права захищено.</p>
-        <img class="footer-logo" src="assets/veezee_small_light.webp" alt="VEEZEE" width="407" height="180" loading="lazy">
+        <span class="brand footer-brand"><img src="assets/veezee_mark.webp" alt="" width="153" height="180" loading="lazy"><span class="brand-text">VEEZEE<small>Ігри та застосунки</small></span></span>
       </div>
     </div>
   </footer>

@@ -32,3 +32,22 @@ document.documentElement.classList.add('js');
 
 var y = document.getElementById('year');
 if (y) y.textContent = new Date().getFullYear();
+
+// Light / dark theme: the <head> script already applied the saved or system theme.
+(function () {
+  var root = document.documentElement;
+  document.querySelectorAll('.theme-toggle').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = next;
+      try { localStorage.setItem('vz-theme', next); } catch (e) {}
+    });
+  });
+  // follow the system theme until the visitor picks one
+  try {
+    var mq = matchMedia('(prefers-color-scheme: light)');
+    mq.addEventListener('change', function (e) {
+      if (!localStorage.getItem('vz-theme')) root.dataset.theme = e.matches ? 'light' : 'dark';
+    });
+  } catch (e) {}
+})();
