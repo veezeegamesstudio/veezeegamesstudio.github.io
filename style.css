@@ -570,3 +570,6 @@ main .section, main .section.glow, main .section.soft { background: transparent;
 .brand-text { font-family: "VZ Anton", Impact, "Arial Narrow", sans-serif; font-weight: 400; font-size: 26px; letter-spacing: .06em; color: transparent; -webkit-text-stroke: 1.2px #fff; filter: drop-shadow(0 0 4px rgba(255,50,60,.8)); }
 .brand-text small { font-family: var(--font); -webkit-text-stroke: 0; color: #ffd9d6; filter: none; letter-spacing: .22em; }
 .footer-brand .brand-text { font-size: 30px; }
+/* лише багряна тема; назва — великими літерами */
+.theme-toggle { display: none !important; }
+.brand-text { text-transform: uppercase; }
