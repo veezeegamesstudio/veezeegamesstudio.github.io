@@ -5,16 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VEEZEE — Games &amp; Apps Studio</title>
   <meta name="description" content="VEEZEE is an independent studio making mobile games and simple, private apps for Android: Knife Quest, Pixel Wings, Lastly, Loudo and more.">
-  <meta name="theme-color" content="#1a0d42">
-  <link rel="icon" href="assets/veezee_mark.webp">
-  <link rel="alternate" hreflang="en" href="index.html">
-  <link rel="alternate" hreflang="uk" href="uk.html">
+  <meta name="theme-color" content="#08020a">
+  <link rel="icon" href="assets/veezee-favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="VEEZEE — Games &amp; Apps Studio">
   <meta property="og:description" content="Independent studio making mobile games and apps.">
   <meta property="og:image" content="assets/knife-quest-banner.jpg">
   <script>try{var t=localStorage.getItem('vz-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
+  <script src="splash/splash.js"></script>
+  <script>
+  (function(){var d=document.documentElement;var seen=false;try{seen=sessionStorage.getItem('vzIntro')}catch(e){}
+   if(seen||!window.VeeSplash){d.classList.add('intro-done');return}
+   try{sessionStorage.setItem('vzIntro','1')}catch(e){}
+   d.classList.add('intro-on');
+   document.addEventListener('DOMContentLoaded',function(){window.VeeSplash.run({mode:'game',mute:true,base:'splash/',onDone:function(){d.classList.remove('intro-on');d.classList.add('intro-done')}})});
+  })();
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -22,7 +29,7 @@
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main">
       <a class="brand" href="#top" aria-label="VEEZEE home">
-        <img src="assets/veezee_mark.webp" alt="" width="153" height="180"><span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span>
+        <span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span>
       </a>
       <div class="nav-tools"><button class="theme-toggle" type="button" aria-label="Light / dark theme"><span aria-hidden="true"></span></button>
       <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button></div>
@@ -31,25 +38,27 @@
         <li><a href="#apps">Apps</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="lang" href="uk.html" hreflang="uk" lang="uk">Українська</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
-      <div class="blob" aria-hidden="true"></div>
-      <div class="wrap hero-inner">
-        <div>
-          <span class="eyebrow">Independent games &amp; apps studio</span>
-          <h1>Small studio.<br><em class="text-grad">Big fun.</em></h1>
-          <p class="lead">VEEZEE makes mobile games you want to play just one more time — and simple, useful apps for everyday life.</p>
-          <div class="actions">
-            <a class="btn btn-gold" href="#games">See our games</a>
-            <a class="btn btn-ghost" href="#contact">Get in touch</a>
-          </div>
+    <section class="hero hero-stage" id="top">
+      <div class="stage">
+        <div class="wall wall-l"><span class="tile" style="--i:0"><img src="assets/products/knife-quest.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:1"><img src="assets/products/pixel-wings.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:2"><img src="assets/products/block-quest.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:3"><img src="assets/products/arrow-escape.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:4"><img src="assets/products/cyber-knife.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:5"><img src="assets/products/birdy-trip.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:6"><img src="assets/products/horde-defense.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:7"><img src="assets/products/beaver-blasters.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:8"><img src="assets/products/lastly.webp" alt="" loading="eager" width="96" height="96"></span></div>
+        <div class="portal"><div class="portal-screen"><h1 class="vz-title" aria-label="VEEZEE"><span style="--n:0">V</span><span style="--n:1">E</span><span style="--n:2">E</span><span style="--n:3">Z</span><span style="--n:4">E</span><span style="--n:5">E</span></h1></div></div>
+        <div class="wall wall-r"><span class="tile" style="--i:0"><img src="assets/products/tapecalc.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:1"><img src="assets/products/day-count.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:2"><img src="assets/products/fresh-shelf.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:3"><img src="assets/products/true-level.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:4"><img src="assets/products/noise-meter.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:5"><img src="assets/products/tally-count.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:6"><img src="assets/products/score-keeper.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:7"><img src="assets/products/wheel-pick.webp" alt="" loading="eager" width="96" height="96"></span><span class="tile" style="--i:8"><img src="assets/products/shift-pay.webp" alt="" loading="eager" width="96" height="96"></span></div>
+        <div class="floor"></div>
+      </div>
+      <div class="wrap stage-title">
+                <span class="stage-eyebrow">Independent games &amp; apps studio</span>
+      </div>
+      <div class="wrap stage-cta">
+        <p class="lead">VEEZEE makes mobile games you want to play just one more time — and simple, useful apps for everyday life.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#games">See our games</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
         </div>
-        <div class="hero-art"><img class="hero-logo" src="assets/veezee_logo_v2.webp" alt="VEEZEE — Games &amp; Apps" width="640" height="722"></div>
       </div>
     </section>
     <div class="hero-fade" aria-hidden="true"></div>
@@ -267,11 +276,10 @@
         <li><a href="#about">About us</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="privacy/index.html">Privacy Policy</a></li>
-        <li><a href="uk.html" hreflang="uk" lang="uk">Українська</a></li>
       </ul>
       <div class="footer-bottom">
         <p class="studio"><strong>VEEZEE</strong><br>Independent games &amp; apps studio<br><a href="mailto:veezeegamesstudio@gmail.com">veezeegamesstudio@gmail.com</a><br>© <span id="year">2026</span> VEEZEE. All rights reserved.</p>
-        <span class="brand footer-brand"><img src="assets/veezee_mark.webp" alt="" width="153" height="180" loading="lazy"><span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span></span>
+        <span class="brand footer-brand"><span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span></span>
       </div>
     </div>
   </footer>
