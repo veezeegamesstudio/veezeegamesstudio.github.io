@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- generated:journal -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is Coyote Time in Games? Real Numbers From Code | VEEZEE</title>
+  <meta name="description" content="Coyote time lets you jump just after leaving a ledge. How long it lasts in Celeste and SuperTux source code, and how many jumps it saves in our simulation.">
+  <meta name="theme-color" content="#08020a">
+  <script>document.documentElement.dataset.theme='dark';document.documentElement.classList.add('intro-done','js')</script>
+  <link rel="icon" href="../assets/veezee-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../main.js" defer></script>
+  <!-- SEO -->
+  <link rel="canonical" href="https://veezeegamesstudio.github.io/journal/coyote-time-and-fair-jumps.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VEEZEE">
+  <meta property="og:title" content="What Is Coyote Time in Games? Real Numbers From Code">
+  <meta property="og:description" content="Coyote time lets you jump just after leaving a ledge. How long it lasts in Celeste and SuperTux source code, and how many jumps it saves in our simulation.">
+  <meta property="og:url" content="https://veezeegamesstudio.github.io/journal/coyote-time-and-fair-jumps.html">
+  <meta property="og:image" content="https://veezeegamesstudio.github.io/assets/og/journal-coyote-time-and-fair-jumps.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A small block figure standing on air just past the edge of a cliff at night, with a dotted jump arc to the other side">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is Coyote Time in Games? Real Numbers From Code">
+  <meta name="twitter:description" content="Coyote time lets you jump just after leaving a ledge. How long it lasts in Celeste and SuperTux source code, and how many jumps it saves in our simulation.">
+  <meta name="twitter:image" content="https://veezeegamesstudio.github.io/assets/og/journal-coyote-time-and-fair-jumps.jpg">
+  <meta name="twitter:image:alt" content="A small block figure standing on air just past the edge of a cliff at night, with a dotted jump arc to the other side">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What Is Coyote Time in Games? Real Numbers From Code","description":"Coyote time lets you jump just after leaving a ledge. How long it lasts in Celeste and SuperTux source code, and how many jumps it saves in our simulation.","image":"https://veezeegamesstudio.github.io/assets/journal/coyote-time-and-fair-jumps/cover.webp","datePublished":"2026-12-23","articleSection":"How to play","author":{"@type":"Organization","name":"VEEZEE team","url":"https://veezeegamesstudio.github.io/"},"publisher":{"@type":"Organization","@id":"https://veezeegamesstudio.github.io/#organization","name":"VEEZEE","url":"https://veezeegamesstudio.github.io/","logo":"https://veezeegamesstudio.github.io/assets/veezee_logo_v2.webp","email":"veezeegamesstudio@gmail.com"},"mainEntityOfPage":"https://veezeegamesstudio.github.io/journal/coyote-time-and-fair-jumps.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://veezeegamesstudio.github.io/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://veezeegamesstudio.github.io/journal/"},{"@type":"ListItem","position":3,"name":"What Is Coyote Time in Games? Real Numbers From Code","item":"https://veezeegamesstudio.github.io/journal/coyote-time-and-fair-jumps.html"}]}</script>
+  <!-- /SEO -->
+</head>
+<body class="journal">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="../index.html" aria-label="VEEZEE home">
+        <span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span>
+      </a>
+      <div class="nav-tools">
+        <a class="nav-journal" href="index.html" aria-current="true">Journal</a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
+      <ul class="menu">
+        <li><a href="../index.html#games">Games</a></li>
+        <li><a href="../index.html#apps">Apps</a></li>
+        <li><a href="../index.html#news">News</a></li>
+        <li><a href="index.html" aria-current="true">Journal</a></li>
+        <li><a href="../closed-test.html">Testing</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article class="jwrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="index.html">Journal</a></nav>
+      <header>
+        <h1>What Is Coyote Time in Games? Real Numbers From Code</h1>
+        <p class="jmeta"><time datetime="2026-12-23">23 Dec 2026</time><span class="jcat">How to play</span><span>7 min read</span><span>VEEZEE team</span></p>
+      </header>
+      <figure class="jcover"><img src="../assets/journal/coyote-time-and-fair-jumps/cover.webp" alt="A small block figure standing on air just past the edge of a cliff at night, with a dotted jump arc to the other side" width="1200" height="675" style="width:min(100%,1102px);background:#161036" fetchpriority="high"></figure>
+      <div class="jbody">
+<p>Coyote time is the short moment after your character runs off a ledge when the jump button still works. In the source code of Celeste and SuperTux it normally lasts 0.1 seconds, about six frames at 60 FPS. In our simulation, that rescued almost every slightly late jump by a player of ordinary precision.</p>
+<p>The name comes from <a href="https://www.gdquest.com/library/glossary/coyote_time/" rel="noopener">Wile E. Coyote</a>, the cartoon animal who can hang in the air for a moment before he falls. We looked for the first person to use it for games and did not find a source we would trust, so we leave that open.</p>
+<h2 id="s-one-window-for-late-one-for-early">One window for late, one for early</h2>
+<p>There is a twin trick at the other end of the jump. You are falling, you want to jump again the instant you land, and you press a hair too soon. Without help the game sees a tap in mid-air and throws it away. With a <strong>jump buffer</strong> it remembers the tap and uses it on landing.</p>
+<figure><img src="../assets/journal/coyote-time-and-fair-jumps/two-windows.svg" alt="Two drawings. Above, a figure just past the end of a ledge jumps from a yellow strip marked 0.1 s. Below, a falling figure taps above a yellow strip marked buffer and jumps after landing" width="640" height="670" style="width:min(100%,592px);" loading="lazy"><figcaption>Yellow is the time a game adds. Grey is where the jump would have worked without any help.</figcaption></figure>
+<p>Maddy Thorson, one of the makers of Celeste, listed both in a <a href="https://maddymakesgames.com/articles/celeste_and_forgiveness/" rel="noopener">short article on the game's forgiveness</a>, together with eight other small mercies. The article adds that the team probably did not invent any of them.</p>
+<h2 id="s-what-the-code-says">What the code says</h2>
+<p>Most explanations give a number without saying where it came from. For two platform games the relevant source is public, so we looked:</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table: Game / Late jump allowed for / Early tap remembered for"><table class="wide"><thead><tr><th scope="col">Game</th><th scope="col">Late jump allowed for</th><th scope="col">Early tap remembered for</th></tr></thead><tbody><tr><td><a href="https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs" rel="noopener">Celeste</a></td><td>0.1 s (<code>JumpGraceTime</code>)</td><td>Not in the published file</td></tr><tr><td><a href="https://github.com/SuperTux/supertux/blob/master/src/object/player.cpp" rel="noopener">SuperTux</a></td><td>0.1 s (<code>COYOTE_TIME</code>)</td><td>0.25 s (<code>JUMP_GRACE_TIME</code>)</td></tr></tbody></table></div>
+<p>We read both files on 23 December 2026. They agree on the ledge. Watch the names, though: "grace" means the late window in one game and the early window in the other. SuperTux also doubles its late window while the penguin is sliding.</p>
+<p>A tenth of a second is about six screen updates at 60 per second. It is also a distance. Celeste's normal running speed is 90 pixels a second in the same file, so the character can travel about 9 pixels past the edge before the offer ends. Thorson's article puts a quarter of a tile at 2 pixels, which makes a tile 8.</p>
+<figure><img src="../assets/journal/coyote-time-and-fair-jumps/one-tile-further.svg" alt="A row of grey tiles ends at a ledge. A red bar shows that the grace time reaches 9 pixels past it, slightly more than one 8 pixel tile" width="640" height="355" style="width:min(100%,640px);" loading="lazy"><figcaption>At full running speed, Celeste's late window is worth a little more than one tile.</figcaption></figure>
+<h2 id="s-how-many-taps-does-it-save">How many taps does it save?</h2>
+<p>We wrote a small simulation to see what each length buys. A runner heads for a ledge and the player aims to jump 30 milliseconds before the edge. Every tap misses that aim by a random amount. The game checks 60 times a second. We ran 200,000 jumps for each number.</p>
+<p>The spread of the taps is our assumption, and it decides everything. One paper alone gives a wide range. In a <a href="https://aaltodoc.aalto.fi/items/835a0748-b86c-4592-ab67-ea03029972c7" rel="noopener">2016 study of timed key presses</a>, the spread grew with the wait. For pressing a key in time with a blinking target, the authors' model put it at about 7% of the interval, or some 63 milliseconds at 0.9 seconds. In the authors' copy of a flying game, where players could see the obstacle coming, the fitted figure was about 0.8%, which is only 6 milliseconds at the shorter of its two jump rhythms. So we picked three round values ourselves and gave them names: steady (10 ms), ordinary (40 ms) and shaky (80 ms). None of them was measured on a player.</p>
+<p><strong>Jumps that work at the ledge, by length of coyote time:</strong></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table: Player / None / 50 ms / 100 ms / 150 ms"><table class="wide"><thead><tr><th scope="col">Player</th><th scope="col">None</th><th scope="col">50 ms</th><th scope="col">100 ms</th><th scope="col">150 ms</th></tr></thead><tbody><tr><td>Steady</td><td>97.5%</td><td>100%</td><td>100%</td><td>100%</td></tr><tr><td>Ordinary</td><td>70.5%</td><td>96.2%</td><td>99.9%</td><td>100%</td></tr><tr><td>Shaky</td><td>60.7%</td><td>81.5%</td><td>93.5%</td><td>98.4%</td></tr></tbody></table></div>
+<p>The first 50 milliseconds do most of the work. Going from 100 to 150 changes next to nothing for the ordinary player and gives the shaky one five more jumps in a hundred. In this model a tenth of a second is about where the gain runs out for everyone but the shaky player.</p>
+<p>The landing side looked worse than we expected. Someone who aims exactly at touchdown is early about half the time, so with no buffer the ordinary player got 58.0% of the jumps. A 50 ms buffer raised that to 92.7%, and 100 ms to 99.6%.</p>
+<h2 id="s-delay-eats-the-window">Delay eats the window</h2>
+<p>Screens, wireless controllers and touch panels all add a wait between your finger and the game. We put a constant delay into the same model, with a 100 ms coyote window. The ordinary player fell from 99.9% to 96.2% with 50 ms of delay, and to 70.4% with 100 ms. That last figure is almost exactly what the player had with no help and no delay at all.</p>
+<p>A real person may learn to press sooner when the delay is steady. Our simulated player never learns, so treat these figures as pessimistic. The direction still helps if you make games: a window that feels generous on your own machine may be half used up on someone else's.</p>
+<h2 id="s-what-the-numbers-leave-out">What the numbers leave out</h2>
+<p>This is arithmetic about taps. We measured nobody. Real errors may not follow a neat bell curve, they may shrink with practice, and a frightening gap can make people press early. Coyote time does nothing for a jump taken too soon from a ledge: you simply land short.</p>
+<p>It also has a price. A longer window lengthens the farthest possible jump, so a gap meant to be impossible may become possible. And a player who steps off a ledge on purpose, then taps for something else, can get a jump they never asked for.</p>
+<h2 id="s-if-you-are-the-one-jumping">If you are the one jumping</h2>
+<ul><li><strong>Late is safer than early at a ledge</strong>, if the game has the window. Run a little closer to the edge than feels sensible.</li><li><strong>On landing, early is safer than late.</strong> Press just before you touch down and keep holding: in both Celeste's description and SuperTux's code, the button has to be held.</li><li><strong>Test it.</strong> Walk slowly off a low step and tap just after leaving it. A few tries will show whether the game forgives you.</li></ul>
+<p>The idea is wider than platform games. While testing Snake for Nokia, Taneli Armanto noticed that it was hard to turn at the very edge of the screen without crashing, and <a href="https://itsnicethat.com/features/taneli-armanto-the-history-of-snake-design-legacies-230221" rel="noopener">added a tiny delay before the crash</a> so that players could still save themselves. There was no ledge and no cartoon, only a few milliseconds given back.</p>
+<h2 id="s-sources">Sources</h2>
+<ul><li><a href="https://maddymakesgames.com/articles/celeste_and_forgiveness/" rel="noopener">Maddy Thorson: Celeste &amp; Forgiveness</a></li><li><a href="https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs" rel="noopener">Celeste: published Player.cs</a></li><li><a href="https://github.com/SuperTux/supertux/blob/master/src/object/player.cpp" rel="noopener">SuperTux: player.cpp</a></li><li><a href="https://aaltodoc.aalto.fi/items/835a0748-b86c-4592-ab67-ea03029972c7" rel="noopener">Byungjoo Lee and Antti Oulasvirta: Modelling Error Rates in Temporal Pointing, CHI 2016 (open copy at Aalto University)</a></li><li><a href="https://doi.org/10.1145/2858036.2858143" rel="noopener">The same paper at the publisher, ACM</a></li><li><a href="https://www.gdquest.com/library/glossary/coyote_time/" rel="noopener">GDQuest glossary: coyote time</a></li><li><a href="https://itsnicethat.com/features/taneli-armanto-the-history-of-snake-design-legacies-230221" rel="noopener">It's Nice That: Taneli Armanto on Snake</a></li></ul>
+      </div>
+      <p class="jall"><a href="index.html">All articles</a></p>
+      <nav class="jnext" aria-labelledby="next-h"><h2 id="next-h">Read next</h2><ul><li><p class="jmeta"><time datetime="2026-12-23">23 Dec 2026</time><span class="jcat">How to play</span></p><a href="knife-throwing-game-tips.html">Knife Throwing Game Tips: Aim Ahead of the Gap</a></li><li><p class="jmeta"><time datetime="2026-12-23">23 Dec 2026</time><span class="jcat">How to play</span></p><a href="8x8-block-puzzle-strategy.html">8x8 Block Puzzle Strategy, Tested in 2,600 Bot Games</a></li></ul></nav>
+      
+      <aside class="jplay" aria-labelledby="play-h"><h2 id="play-h">Play our games</h2><ul class="jgames jgames-1"><li class="jgame"><img class="jgame-shot" src="../assets/shots/knife-quest-s.webp" alt="Knife Quest: Spin &amp; Hit screenshot" width="480" height="298" loading="lazy" decoding="async"><div class="jgame-body"><div class="jgame-top"><img class="jicon" src="../assets/products/knife-quest.webp" alt="" width="56" height="56" loading="lazy"><div><h3>Knife Quest: Spin &amp; Hit</h3><p class="jgenre">Arcade</p></div></div><p>Throw knives into a spinning target, dodge the blades already stuck in it and beat the bosses.</p><a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.veezee.knifequest" rel="noopener">Get it on Google Play</a></div></li></ul><p class="jall"><a href="../index.html#games">See all our games</a></p></aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="../index.html#games">Games</a></li>
+        <li><a href="../index.html#apps">Apps</a></li>
+        <li><a href="../index.html#news">News</a></li>
+        <li><a href="index.html" aria-current="true">Journal</a></li>
+        <li><a href="../closed-test.html">Testing</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+      </ul>
+      <div class="footer-bottom">
+        <p class="studio"><strong>VEEZEE</strong><br>Independent games &amp; apps studio<br><a href="mailto:veezeegamesstudio@gmail.com">veezeegamesstudio@gmail.com</a></p>
+        <span class="brand footer-brand"><span class="brand-text">VEEZEE<small>Games &amp; Apps</small></span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
