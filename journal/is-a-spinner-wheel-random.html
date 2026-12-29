@@ -27,7 +27,7 @@
   <meta name="twitter:description" content="Is that name wheel truly random, or rigged? See one real 1,000-spin test, learn why uneven results can still be fair, and run a simple check yourself.">
   <meta name="twitter:image" content="https://veezeegamesstudio.github.io/assets/og/journal-is-a-spinner-wheel-random.jpg">
   <meta name="twitter:image:alt" content="A drawing of a spinner wheel with eight equal slices and a pointer at the top">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Is a Spinner Wheel Rigged? How to Test Any Wheel","description":"Is that name wheel truly random, or rigged? See one real 1,000-spin test, learn why uneven results can still be fair, and run a simple check yourself.","image":"https://veezeegamesstudio.github.io/assets/journal/is-a-spinner-wheel-random/cover.webp","datePublished":"2026-12-23","articleSection":"Practical","author":{"@type":"Organization","name":"VEEZEE team","url":"https://veezeegamesstudio.github.io/"},"publisher":{"@type":"Organization","@id":"https://veezeegamesstudio.github.io/#organization","name":"VEEZEE","url":"https://veezeegamesstudio.github.io/","logo":"https://veezeegamesstudio.github.io/assets/veezee_logo_v2.webp","email":"veezeegamesstudio@gmail.com"},"mainEntityOfPage":"https://veezeegamesstudio.github.io/journal/is-a-spinner-wheel-random.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Is a Spinner Wheel Rigged? How to Test Any Wheel","description":"Is that name wheel truly random, or rigged? See one real 1,000-spin test, learn why uneven results can still be fair, and run a simple check yourself.","image":"https://veezeegamesstudio.github.io/assets/journal/is-a-spinner-wheel-random/cover.webp","datePublished":"2026-12-23","dateModified":"2026-12-29","articleSection":"Practical","author":{"@type":"Organization","name":"VEEZEE team","url":"https://veezeegamesstudio.github.io/"},"publisher":{"@type":"Organization","@id":"https://veezeegamesstudio.github.io/#organization","name":"VEEZEE","url":"https://veezeegamesstudio.github.io/","logo":"https://veezeegamesstudio.github.io/assets/veezee_logo_v2.webp","email":"veezeegamesstudio@gmail.com"},"mainEntityOfPage":"https://veezeegamesstudio.github.io/journal/is-a-spinner-wheel-random.html"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://veezeegamesstudio.github.io/"},{"@type":"ListItem","position":2,"name":"Journal","item":"https://veezeegamesstudio.github.io/journal/"},{"@type":"ListItem","position":3,"name":"Is a Spinner Wheel Rigged? How to Test Any Wheel","item":"https://veezeegamesstudio.github.io/journal/is-a-spinner-wheel-random.html"}]}</script>
   <!-- /SEO -->
 </head>
@@ -59,7 +59,7 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="index.html">Journal</a></nav>
       <header>
         <h1>Is a Spinner Wheel Rigged? How to Test Any Wheel</h1>
-        <p class="jmeta"><time datetime="2026-12-23">23 Dec 2026</time><span class="jcat">Practical</span><span>5 min read</span><span>VEEZEE team</span></p>
+        <p class="jmeta"><time datetime="2026-12-23">23 Dec 2026</time><span class="jcat">Practical</span><span>6 min read</span><span>VEEZEE team</span><span>Updated <time datetime="2026-12-29">29 Dec 2026</time></span></p>
       </header>
       <figure class="jcover"><img src="../assets/journal/is-a-spinner-wheel-random/cover.webp" alt="A drawing of a spinner wheel with eight equal slices and a pointer at the top" width="1200" height="675" style="width:min(100%,1102px);background:#320f2d" fetchpriority="high"></figure>
       <div class="jbody">
@@ -77,16 +77,43 @@
 <figure><img src="../assets/journal/is-a-spinner-wheel-random/test-1000.webp" alt="Bar chart from Choosly: Pizza 11.6%, Sushi 13.4%, Burger 11.3%, Pasta 15.4%, Salad 13.1%, Tacos 11.3%, Ramen 12.2%, Something new 11.7%" width="620" height="640" style="width:min(100%,601px);background:#fef3e2" loading="lazy"><figcaption>One 1,000-spin run in Choosly. An equal share would be 12.5%.</figcaption></figure>
 <p>Each slice should get about 125 wins, or 12.5%. Pasta got 154. Is that suspicious?</p>
 <p>The usual tool for this question is the <a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm" rel="noopener">chi-square test</a>. For every slice, take the difference between the real and the expected count, square it, divide by the expected count, and add everything up. Our run gives 11.2. For eight slices the common cutoff is <a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda3674.htm" rel="noopener">14.067</a>, so this run passes. A perfectly fair wheel would look this uneven, or worse, about 13 times in 100.</p>
-<p>Pasta alone is a rarer sight. We simulated 40,000 fair tests of 1,000 spins and noted the luckiest slice in each. It typically finished near 14%, and reached 15.4% or more in about 3 tests out of 100. That is unusual but not alarming, and the right response is to run the test again and see whether the same slice wins. A biased slice stays ahead. A lucky one drops back.</p>
+<p>Pasta alone is a rarer sight. We simulated 40,000 fair tests of 1,000 spins and noted the luckiest slice in each. It typically finished near 14%, and reached 15.4% or more in about 3 tests out of 100. That is unusual but not alarming, and the right response is to run the test again and see whether the same slice wins. A biased slice stays ahead. A lucky one drops back. Cards invite the same suspicion, and there too the deal is blamed too often: in our test, <a href="solitaire-win-percentage.html">most solitaire games a simple program lost</a> could have been won.</p>
 <figure><img src="../assets/journal/is-a-spinner-wheel-random/tallest-slice.svg" alt="Bar chart of the luckiest slice in simulated fair tests: most fall between 13.5% and 14.5%, few reach 15.4%" width="640" height="430" style="width:min(100%,640px);" loading="lazy"><figcaption>The luckiest of eight equal slices in 40,000 simulated fair tests. Taller bars mean it happened more often.</figcaption></figure>
 <h2 id="s-the-same-name-twice-in-a-row">The same name twice in a row</h2>
 <p>Repeats cause more suspicion than anything else. With eight equal slices, the chance that the next spin repeats the last one is 1 in 8. Over ten spins you get nine such chances, and the probability of at least one immediate repeat is about 70%.</p>
-<p>A wheel that never repeated itself would be the odd one. If you don't want repeats, for example when each child should get one turn, take the winner off the wheel after each spin. That is a different draw, and a fair one too.</p>
+<p>A wheel that never repeated itself would be the odd one. If you don't want repeats, for example when each child should get one turn, take the winner off the wheel after each spin. That is a different draw, and a fair one too. Falling-block games met the same complaint, and many now deal their shapes from <a href="seven-bag-randomizer.html">a shuffled bag</a> so that none stays away for long.</p>
 <h2 id="s-look-at-the-slices-first">Look at the slices first</h2>
 <p>Some wheels are uneven on purpose. In Choosly you can give an option a weight, which makes its slice bigger and its wins more frequent. That is honest as long as the picture matches the odds. Before a draw that matters to people, open the list and check that the slices are the size everyone expects and that no name appears twice.</p>
 <h2 id="s-a-check-you-can-do-on-any-wheel">A check you can do on any wheel</h2>
 <ol><li>Make a wheel with four equal options. Fewer options need fewer spins.</li><li>Decide on the number of spins before you start. Use 100 if you are doing it by hand.</li><li>Write down every result, including the ones that look boring.</li><li>Work out the chi-square sum as above. With 100 spins on four options, the expected count is 25 each.</li><li>Compare it with the cutoff in the table.</li></ol>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Table: Equal options / Cutoff"><table><thead><tr><th scope="col">Equal options</th><th scope="col">Cutoff</th></tr></thead><tbody><tr><td>4</td><td>7.815</td></tr><tr><td>6</td><td>11.070</td></tr><tr><td>8</td><td>14.067</td></tr><tr><td>10</td><td>16.919</td></tr></tbody></table></div>
+<section class="jtool" aria-labelledby="chi-h">
+<h3 id="chi-h">Check your own counts</h3>
+<p>Type how many times each equal option won, separated by commas or spaces.</p>
+<label for="chi-in">Counts, 2 to 12 options</label>
+<input id="chi-in" type="text" inputmode="text" autocomplete="off" value="31, 22, 19, 28">
+<p class="jout" id="chi-out" role="status"></p>
+<noscript><p>This check needs JavaScript. The steps above give the same result by hand.</p></noscript>
+</section>
+<script>
+(function () {
+  // 5% critical values of chi-square for 1 to 11 degrees of freedom, NIST table
+  var cut = [3.841, 5.991, 7.815, 9.488, 11.070, 12.592, 14.067, 15.507, 16.919, 18.307, 19.675];
+  var box = document.getElementById('chi-in'), out = document.getElementById('chi-out');
+  function run() {
+    var t = box.value.trim(), parts = t ? t.split(/[\s,;]+/).filter(Boolean) : [];
+    if (parts.some(function (x) { return !/^\d{1,7}$/.test(x); })) { out.textContent = 'Use whole numbers only, for example 31, 22, 19, 28.'; return; }
+    var n = parts.map(Number), k = n.length, sum = n.reduce(function (a, b) { return a + b; }, 0);
+    if (k < 2 || k > 12) { out.textContent = 'Enter between 2 and 12 counts, one for each option. Write 0 for an option that never won.'; return; }
+    var want = sum / k;
+    if (want < 5) { out.textContent = 'Too few spins: ' + sum + ' for ' + k + ' options. The test needs at least ' + 5 * k + '.'; return; }
+    var x = n.reduce(function (a, b) { return a + (b - want) * (b - want) / want; }, 0), c = cut[k - 2];
+    out.textContent = sum + ' spins, ' + (Math.round(want * 10) / 10) + ' expected for each option. The sum is ' + x.toFixed(2) + ' and the cutoff is ' + c + '. ' +
+      (x <= c ? 'No large bias shows up. That does not prove the wheel is fair.' : 'More uneven than about 19 fair wheels in 20. Repeat the whole test once before you blame the wheel.');
+  }
+  box.addEventListener('input', run); run();
+})();
+</script>
 <p>These are the 5% values from the <a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda3674.htm" rel="noopener">same NIST table</a>, so a fair wheel will fail about one time in twenty. If yours fails, repeat the whole test once before accusing anybody.</p>
 <p>Keep the limits in mind. In our simulation of an eight-slice wheel where one slice secretly had double odds, 100 spins caught it only about half the time, while 400 caught it almost always. A 20% advantage usually slipped past even 1,000 spins. Passing means that no large bias showed up. It cannot prove that a wheel is fair, and that includes ours.</p>
 <h2 id="s-sources">Sources</h2>
