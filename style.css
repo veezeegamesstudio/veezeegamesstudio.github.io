@@ -757,3 +757,16 @@ html:has(body.journal) { scrollbar-gutter: stable; }
 .pcoming { margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #ffe08a; }
 [data-theme="light"] .pcoming { color: #8a5a00; }
 .gjoin { margin: 0 0 22px; }
+
+/* small calculators inside articles */
+.jtool { margin: 30px 0; padding: 20px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,214,92,.45); }
+.jtool h3 { margin: 0 0 8px; }
+.jtool p { margin: 0 0 12px; }
+.jtool label { display: block; margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.jtool input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1.5px solid rgba(255,255,255,.35); background: rgba(0,0,0,.35); color: #fff; font: inherit; font-size: 18px; }
+.jtool input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.jtool .jout { margin: 14px 0 0; font-weight: 700; color: #ffe08a; }
+.jrow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+/* long bare links in policies must not widen a phone screen */
+.prose { overflow-wrap: anywhere; }
